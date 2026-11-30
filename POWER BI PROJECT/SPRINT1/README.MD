@@ -106,7 +106,6 @@ This dashboard can help stakeholders:
 
 ---
 
-## 📷 Dashboard Preview
 
 ## 📷 Dashboard Previews
 
