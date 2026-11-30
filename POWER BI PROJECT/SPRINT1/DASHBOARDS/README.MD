@@ -22,20 +22,20 @@ These previews provide a visual overview of the project's data analysis and dash
 ![Executive Dashboard](executive.png)
 
 ### 💳 Payments & Fraud Analysis
-![Payments & Fraud Dashboard](DASHBOARDS/payment%20%26%20fraud.png)
+![Payments & Fraud Dashboard](payment%20%26%20fraud.png)
 
 ### 💰 Loans & Risk Analysis
-![Loans & Risk Dashboard](DASHBOARDS/loans%20%26%20risks.png)
+![Loans & Risk Dashboard](loans%20%26%20risks.png)
 
 ### 👥 Cards & Customer Analysis
-![Cards & Customers Dashboard](DASHBOARDS/cards%20%26%20customers.png)
+![Cards & Customers Dashboard](cards%20%26%20customers.png)
 
 ### 🏢 Branches & HR Analysis
-![Branches & HR Dashboard](DASHBOARDS/branches%20%26%20hr.png)
+![Branches & HR Dashboard](branches%20%26%20hr.png)
 
 ### 📍 Geographic & Branch Analysis
-![Geo & Branch Dashboard](DASHBOARDS/geo%20%26%20branch%20map.png)
+![Geo & Branch Dashboard](geo%20%26%20branch%20map.png)
 
 ### 🔍 Bank Drill-Through Analysis
-![Bank Drill Through Dashboard](DASHBOARDS/bank%20drill%20through.png)
+![Bank Drill Through Dashboard](bank%20drill%20through.png)
 ---
