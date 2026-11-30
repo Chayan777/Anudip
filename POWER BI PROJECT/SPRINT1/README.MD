@@ -122,11 +122,11 @@ This dashboard can help stakeholders:
 ### 👥 Cards & Customer Analysis
 ![Cards & Customers Dashboard](DASHBOARDS/cards%20%26%20customers.png)
 
-### 📍 Geographic & Branch Analysis
-![Geo & Branch Dashboard](DASHBOARDS/geo%20%26%20branch%20map.png)
-
 ### 🏢 Branches & HR Analysis
 ![Branches & HR Dashboard](DASHBOARDS/branches%20%26%20hr.png)
+
+### 📍 Geographic & Branch Analysis
+![Geo & Branch Dashboard](DASHBOARDS/geo%20%26%20branch%20map.png)
 
 ### 🔍 Bank Drill-Through Analysis
 ![Bank Drill Through Dashboard](DASHBOARDS/bank%20drill%20through.png)
