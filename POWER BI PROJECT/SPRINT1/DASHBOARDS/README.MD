@@ -19,7 +19,7 @@ These previews provide a visual overview of the project's data analysis and dash
 ## 📷 Dashboard Previews
 
 ### 🏦 Executive Dashboard
-![Executive Dashboard](DASHBOARDS/executive.png)
+![Executive Dashboard](executive.png)
 
 ### 💳 Payments & Fraud Analysis
 ![Payments & Fraud Dashboard](DASHBOARDS/payment%20%26%20fraud.png)
