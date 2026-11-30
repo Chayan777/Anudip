@@ -113,11 +113,11 @@ This dashboard can help stakeholders:
 ### 🏦 Executive Dashboard
 ![Executive Dashboard](DASHBOARDS/executive.png)
 
-### 💰 Loans & Risk Analysis
-![Loans & Risk Dashboard](DASHBOARDS/loans%20%26%20risks.png)
-
 ### 💳 Payments & Fraud Analysis
 ![Payments & Fraud Dashboard](DASHBOARDS/payment%20%26%20fraud.png)
+
+### 💰 Loans & Risk Analysis
+![Loans & Risk Dashboard](DASHBOARDS/loans%20%26%20risks.png)
 
 ### 👥 Cards & Customer Analysis
 ![Cards & Customers Dashboard](DASHBOARDS/cards%20%26%20customers.png)
